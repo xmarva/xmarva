@@ -1,8 +1,8 @@
 # 👋 Hi, I’m Eva
 
-I'm an ML / MLOps Engineer with 6+ years of experience. \
+I'm an ML Engineer and a Cognitive Scientist. \
 Currently working on AI systems for cybersecurity and quantitative trading. \
-More about my work on my [cute little website](https://xmarva.github.io). 
+More about my work on my [cute little website](https://blog.korolevalab.com/). 
 
 ## ✍️ Latest Blogposts
 <!-- BLOG-POST-LIST:START -->
