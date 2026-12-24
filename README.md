@@ -6,11 +6,11 @@ More about my work on my [cute little website](https://xmarva.github.io).
 
 ## ✍️ Latest Blogposts
 <!-- BLOG-POST-LIST:START -->
+- [Perception as Bayesian inference, from optical illusions to hallucinations](https://blog.korolevalab.com/blog/2026/cognitive-science-03-bayesian-brain/)
+- [A single biological neuron computes like a deep neural network](https://blog.korolevalab.com/blog/2026/cognitive-science-02-biological-neuron/)
+- [fMRI encoding models predict brain activity from GPT-2](https://blog.korolevalab.com/blog/2026/cognitive-science-01-fmri-encoding/)
 - [Whisper turns speech into text with an encoder–decoder Transformer](https://blog.korolevalab.com/blog/2026/transformer-architectures-14-whisper/)
 - [How vision-language models read images, from LLaVA to Qwen2-VL](https://blog.korolevalab.com/blog/2026/transformer-architectures-13-vlm/)
-- [CLIP and SigLIP put images and text in one space](https://blog.korolevalab.com/blog/2026/transformer-architectures-12-clip/)
-- [The Vision Transformer reads images as sequences of patches](https://blog.korolevalab.com/blog/2026/transformer-architectures-11-vit/)
-- [How accurate is Polymarket? Calibration, longshot bias and a volume trap](https://blog.korolevalab.com/blog/2026/polymarket-accuracy/)
 <!-- BLOG-POST-LIST:END -->
 
 
