@@ -16,11 +16,11 @@ More about my work on my [cute little website](https://evakoroleva.com/).
 
 ## 🛠️ Technologies I Work With  
 
-- `Python`, `C++`, `Wolfram`, `LaTex`, `Git`
+- `Python`, `C++`, `Wolfram`, `LaTeX`, `Git`
 
 - `NumPy`, `Pandas`, `Matplotlib`, `Plotly`
 
-- `PyTorch`, `Lightning`, `Huggitng Face libs`, `OpenCV`
+- `PyTorch`, `Lightning`, `Hugging Face libs`, `OpenCV`
   
 - `MlFlow`, `DVC`, `Weights & Biases`, `Hydra`, `Optuna`, `Prometheus`, `Grafana` 
 
