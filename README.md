@@ -6,11 +6,11 @@ More about my work on my [cute little website](https://evakoroleva.com/).
 
 ## ✍️ Latest Blogposts
 <!-- BLOG-POST-LIST:START -->
+- [Eigenvectors, PCA and the ring of weekdays inside a language model](https://modelsofmind.com/blog/2026/math-for-ml-03-eigenvectors-pca/)
+- [Matrix multiplication and einsum in a Transformer](https://modelsofmind.com/blog/2026/math-for-ml-02-matrix-multiplication/)
+- [Dot products and cosine similarity in 4,096 dimensions](https://modelsofmind.com/blog/2026/math-for-ml-01-dot-products/)
+- [How Claude works and why it is so smart](https://modelsofmind.com/blog/2026/how-claude-works/)
 - [Attention, working memory and the binding problem in people and VLMs](https://modelsofmind.com/blog/2026/cognitive-science-05-attention-binding/)
-- [Vision models and the ventral stream, from tuning curves to shape bias](https://modelsofmind.com/blog/2026/cognitive-science-04-ventral-stream/)
-- [Perception as Bayesian inference, from optical illusions to hallucinations](https://modelsofmind.com/blog/2026/cognitive-science-03-bayesian-brain/)
-- [A single biological neuron computes like a deep neural network](https://modelsofmind.com/blog/2026/cognitive-science-02-biological-neuron/)
-- [fMRI encoding models predict brain activity from GPT-2](https://modelsofmind.com/blog/2026/cognitive-science-01-fmri-encoding/)
 <!-- BLOG-POST-LIST:END -->
 
 
