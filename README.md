@@ -6,11 +6,11 @@ More about my work on my [cute little website](https://evakoroleva.com/).
 
 ## ✍️ Latest Blogposts
 <!-- BLOG-POST-LIST:START -->
+- [Diffusion Transformers from DiT to Stable Diffusion 3](https://modelsofmind.com/blog/2027/transformer-architectures-15-dit/)
+- [Making a small translator better with distillation and more data](https://modelsofmind.com/blog/2027/transformers-from-scratch-10-distillation/)
 - [Eigenvectors, PCA and the ring of weekdays inside a language model](https://modelsofmind.com/blog/2026/math-for-ml-03-eigenvectors-pca/)
 - [Matrix multiplication and einsum in a Transformer](https://modelsofmind.com/blog/2026/math-for-ml-02-matrix-multiplication/)
 - [Dot products and cosine similarity in 4,096 dimensions](https://modelsofmind.com/blog/2026/math-for-ml-01-dot-products/)
-- [How Claude works and why it is so smart](https://modelsofmind.com/blog/2026/how-claude-works/)
-- [Attention, working memory and the binding problem in people and VLMs](https://modelsofmind.com/blog/2026/cognitive-science-05-attention-binding/)
 <!-- BLOG-POST-LIST:END -->
 
 
